@@ -21,6 +21,9 @@ filterButtons.forEach((button) => {
   button.addEventListener("click", () => filterFood(button.dataset.filter));
 });
 
+// Đồng bộ trạng thái truy cập của bộ lọc ngay khi trang tải.
+filterFood("all");
+
 document.querySelectorAll(".category-card").forEach((card) => {
   card.addEventListener("click", () => filterFood(card.dataset.filter));
 });
