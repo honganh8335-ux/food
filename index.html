@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Góc Ăn Ngon — khám phá món ngon, công thức dễ làm và cảm hứng ăn uống mỗi ngày.">
+  <title>Góc Ăn Ngon — Ăn ngon, sống vui</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Nunito:wght@700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Góc Ăn Ngon trang chủ"><span class="brand-mark">✳</span> góc ăn ngon<span class="brand-dot">.</span></a>
+    <nav aria-label="Điều hướng chính">
+      <a href="#kham-pha">Khám phá</a><a href="#mon-noi-bat">Món nổi bật</a><a href="#meo-hay">Mẹo hay</a>
+    </nav>
+    <a class="header-cta" href="#mon-noi-bat">Tìm món hôm nay <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="sparkle">✦</span> ĂN NGON MỖI NGÀY</span>
+        <h1>Hôm nay ăn gì<br>cho <em>vui nhỉ?</em></h1>
+        <p>Một chiếc góc nhỏ dành cho những chiếc bụng mê ăn. Cùng khám phá món ngon, công thức dễ làm và những ý tưởng ăn uống thật vui nhé!</p>
+        <div class="hero-actions"><a class="button button-primary" href="#mon-noi-bat">Khám phá món ngon <span>→</span></a><a class="text-link" href="#kham-pha">Xem danh mục ↓</a></div>
+        <div class="hero-note"><span class="note-icon">♡</span><span><strong>Ăn ngon là một niềm vui.</strong><br>Chẳng cần dịp đặc biệt mới được ăn món mình thích.</span></div>
+      </div>
+      <div class="hero-art" aria-label="Minh họa các món ăn ngon">
+        <div class="hero-blob"></div>
+        <div class="food-emoji emoji-bowl">🍜</div><div class="food-emoji emoji-avocado">🥑</div><div class="food-emoji emoji-strawberry">🍓</div>
+        <div class="hero-sticker">good<br>food<br><span>good mood!</span></div>
+        <div class="hero-caption">một chút ngon lành ✿</div>
+      </div>
+    </section>
+
+    <section class="category-section section-wrap" id="kham-pha">
+      <div class="section-heading"><div><span class="eyebrow">CHỌN THEO MOOD</span><h2>Thèm gì thì <em>ghé đó.</em></h2></div><p>Không biết ăn gì? Bắt đầu từ món bạn đang thèm nha.</p></div>
+      <div class="category-grid">
+        <a class="category-card peach" href="#mon-noi-bat" data-filter="all"><span>🍽️</span><strong>Tất cả món ngon</strong><small>Đủ món cho mọi mood</small></a>
+        <a class="category-card mint" href="#mon-noi-bat" data-filter="main"><span>🍚</span><strong>Món no bụng</strong><small>Cơm, mì và món chính</small></a>
+        <a class="category-card lavender" href="#mon-noi-bat" data-filter="snack"><span>🥐</span><strong>Ăn vặt vui vui</strong><small>Nhâm nhi cả ngày</small></a>
+        <a class="category-card yellow" href="#mon-noi-bat" data-filter="drink"><span>🧋</span><strong>Nước uống</strong><small>Mát lành, tỉnh táo</small></a>
+      </div>
+    </section>
+
+    <section class="featured-section" id="mon-noi-bat">
+      <div class="section-wrap">
+        <div class="section-heading"><div><span class="eyebrow">GỢI Ý HÔM NAY</span><h2>Món ngon <em>khó chối từ.</em></h2></div><a class="text-link" href="#meo-hay">Thêm cảm hứng →</a></div>
+        <div class="filter-row" role="group" aria-label="Lọc món ăn">
+          <button class="filter active" data-filter="all">Tất cả</button><button class="filter" data-filter="main">Món chính</button><button class="filter" data-filter="snack">Ăn vặt</button><button class="filter" data-filter="drink">Đồ uống</button>
+        </div>
+        <div class="food-grid" id="food-grid">
+          <article class="food-card" data-category="main"><div class="food-photo photo-noodles"><span>🍜</span><small>BEST COMFORT FOOD</small></div><div class="food-info"><div class="food-meta"><span>MÓN CHÍNH</span><span>♡ Dễ mê</span></div><h3>Bún bò thơm nức</h3><p>Nước dùng đậm đà, chút cay nhẹ và thật nhiều rau thơm.</p><div class="food-bottom"><span>⏱ 35–45 phút</span><span class="tag">Ấm bụng</span></div></div></article>
+          <article class="food-card" data-category="snack"><div class="food-photo photo-toast"><span>🥪</span><small>QUICK & EASY</small></div><div class="food-info"><div class="food-meta"><span>ĂN VẶT</span><span>♡ Gọn nhẹ</span></div><h3>Bánh mì trứng</h3><p>Giòn rụm bên ngoài, mềm thơm bên trong. Nhanh mà ngon!</p><div class="food-bottom"><span>⏱ 10 phút</span><span class="tag">Nhanh gọn</span></div></div></article>
+          <article class="food-card" data-category="drink"><div class="food-photo photo-tea"><span>🍵</span><small>FRESH MOMENT</small></div><div class="food-info"><div class="food-meta"><span>ĐỒ UỐNG</span><span>♡ Thanh mát</span></div><h3>Trà đào cam sả</h3><p>Hương đào dịu ngọt, cam thơm và sả thoang thoảng.</p><div class="food-bottom"><span>⏱ 10 phút</span><span class="tag">Giải nhiệt</span></div></div></article>
+          <article class="food-card" data-category="main"><div class="food-photo photo-rice"><span>🍱</span><small>HOME-STYLE</small></div><div class="food-info"><div class="food-meta"><span>MÓN CHÍNH</span><span>♡ Cơm nhà</span></div><h3>Cơm gà xối mỡ</h3><p>Da gà vàng thơm, cơm nóng và dưa chua ăn kèm.</p><div class="food-bottom"><span>⏱ 30 phút</span><span class="tag">Đậm đà</span></div></div></article>
+          <article class="food-card" data-category="snack"><div class="food-photo photo-cake"><span>🍰</span><small>SWEET LITTLE THING</small></div><div class="food-info"><div class="food-meta"><span>ĂN VẶT</span><span>♡ Ngọt ngào</span></div><h3>Bánh flan mềm mịn</h3><p>Mịn mượt, thơm mùi trứng sữa cùng lớp caramel.</p><div class="food-bottom"><span>⏱ 20 phút + làm lạnh</span><span class="tag">Tráng miệng</span></div></div></article>
+          <article class="food-card" data-category="drink"><div class="food-photo photo-smoothie"><span>🥭</span><small>FRUITY DAY</small></div><div class="food-info"><div class="food-meta"><span>ĐỒ UỐNG</span><span>♡ Tươi vui</span></div><h3>Sinh tố xoài</h3><p>Xoài chín xay mịn cùng sữa chua, thơm béo vừa đủ.</p><div class="food-bottom"><span>⏱ 5 phút</span><span class="tag">Trái cây</span></div></div></article>
+        </div>
+        <p class="empty-state" id="empty-state" hidden>Chưa có món trong danh mục này. Thử chọn mục khác nhé!</p>
+      </div>
+    </section>
+
+    <section class="tip-section section-wrap" id="meo-hay">
+      <div class="tip-card"><div class="tip-icon">💡</div><div><span class="eyebrow">MẸO NHỎ MỖI NGÀY</span><h2>Ăn ngon hơn với vài điều <em>nho nhỏ.</em></h2><p>Chuẩn bị nguyên liệu trước, nêm nếm từng chút và đừng quên thêm rau xanh, trái cây vào bữa ăn. Nấu ăn vui nhất khi mình thoải mái sáng tạo!</p></div><div class="tip-doodle">🥬<br>🍋<br>🍅</div></div>
+    </section>
+    <section class="closing section-wrap"><span>♡</span><h2>Chúc bạn luôn có một<br>bữa ăn thật <em>vui vẻ!</em></h2><p>Good food, good mood. Hẹn gặp lại ở món ngon tiếp theo nhé.</p></section>
+  </main>
+  <footer><a class="brand" href="#"><span class="brand-mark">✳</span> góc ăn ngon<span class="brand-dot">.</span></a><span>Made with ♡ and a little food obsession.</span><span>© 2026 Góc Ăn Ngon</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
