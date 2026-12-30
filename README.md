@@ -86,6 +86,6 @@ Made with ♡ and a little food obsession.
 - Mỗi món có tên tiếng Việt, tên gọi khác và tên tiếng Anh khi phù hợp. Giá chỉ là khoảng tham khảo, có thể thay đổi theo cửa hàng và khu vực.
 
 ### Ghi chú kỹ thuật
-- Nền dùng ảnh từ Unsplash/nhà cung cấp ảnh bên ngoài; hiệu ứng chuyển động được tạo bằng CSS để không tăng dung lượng repository.
+- Nền và ảnh hero dùng ảnh ramen Unsplash đã kiểm tra; nền chuyển động chậm bằng CSS pan/zoom, không cần tải GIF nặng.
 - Font Noelan được nạp từ CDNFonts; Times New Roman dùng font hệ thống cho phần nội dung món ăn.
 - Các món ăn và bộ lọc hiện tại được giữ nguyên; phần mô tả được bổ sung bằng JavaScript.
