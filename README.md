@@ -73,3 +73,19 @@ Hãy đọc README này trước khi sửa code. Tiếp tục từ trạng thái
 
 ---
 Made with ♡ and a little food obsession.
+
+
+## Nhật ký cập nhật — Ramen visual refresh
+
+### Đã thực hiện
+- Thêm nền ảnh ramen với hiệu ứng chuyển động pan/zoom chậm và lớp phủ đen mờ để nền không lấn át nội dung.
+- Thay emoji tô mì ở hero bằng ảnh ramen chụp thực tế hơn; tinh chỉnh các sticker nổi (bơ, dâu, narutomaki, đũa) để đồng bộ với chủ đề.
+- Chuyển các heading sang font Noelan, giữ nguyên bảng màu cam san hô, kem, xanh pastel và vàng nhạt.
+- Tăng cỡ chữ các thành phần hiện có lên khoảng 1,5 lần; giữ nguyên cấu trúc và chức năng của các component, bộ lọc danh mục.
+- Bổ sung hộp nội dung chi tiết cho từng món. Mỗi hộp dùng Times New Roman, có hiệu ứng float-in khi mở và trình bày đúng 5 phần: gợi vị/hình ảnh, trải nghiệm/nguyên liệu, cách thưởng thức, chuyện bên lề, giá/địa điểm/cách mua.
+- Mỗi món có tên tiếng Việt, tên gọi khác và tên tiếng Anh khi phù hợp. Giá chỉ là khoảng tham khảo, có thể thay đổi theo cửa hàng và khu vực.
+
+### Ghi chú kỹ thuật
+- Nền dùng ảnh từ Unsplash/nhà cung cấp ảnh bên ngoài; hiệu ứng chuyển động được tạo bằng CSS để không tăng dung lượng repository.
+- Font Noelan được nạp từ CDNFonts; Times New Roman dùng font hệ thống cho phần nội dung món ăn.
+- Các món ăn và bộ lọc hiện tại được giữ nguyên; phần mô tả được bổ sung bằng JavaScript.
